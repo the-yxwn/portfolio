@@ -1,0 +1,12 @@
+{
+  "name": "Yogesh-portfolio",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "vite": "^7.3.1"
+  }
+}
